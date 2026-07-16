@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>JavaScript Functions</title>
+</head>
+<body>
+
+<h2>JavaScript Functions</h2>
+
+
+<script>
+
+function printName() {
+    console.log("Praveena");
+}
+printName();
+
+function add(a, b) {
+    console.log(a + b);
+}
+add(10, 20);
+
+function subtract(a, b) {
+    console.log(a - b);
+}
+subtract(20, 10);
+
+function evenOdd(num) {
+    if (num % 2 == 0) {
+        console.log("Even");
+    } else {
+        console.log("Odd");
+    }
+}
+evenOdd(15);
+
+function sum(a, b, c) {
+    console.log(a + b + c);
+}
+sum(10, 20, 30);
+
+function square(num) {
+    return num * num;
+}
+console.log(square(5));
+
+let multiply = (a, b) => {
+    console.log(a * b);
+}
+multiply(5, 4);
+
+function calculator(a, b) {
+    console.log("Addition = " + (a + b));
+    console.log("Subtraction = " + (a - b));
+    console.log("Multiplication = " + (a * b));
+    console.log("Division = " + (a / b));
+}
+calculator(20, 10);
+
+function vote(age) {
+    if (age >= 18) {
+        console.log("Eligible for Voting");
+    } else {
+        console.log("Not Eligible for Voting");
+    }
+}
+vote(20);
+
+function login(username, password) {
+    if (username == "admin" && password == "1234") {
+        return "Login Success";
+    } else {
+        return "Login Failed";
+    }
+}
+
+console.log(login("admin", "1234"));
+
+</script>
+
+</body>
+</html>
